@@ -1,0 +1,18 @@
+# ignore virtual environment
+.venv/
+
+# ignore Jupyter checkpoints
+.ipynb_checkpoints/
+
+# ignore python cache
+__pycache__/
+*.pyc
+
+# ignore data outputs
+*.csv
+
+# keep raw data
+!data/heart_failure.csv
+
+# ignore VS Code settings
+.vscode/
